@@ -1,0 +1,317 @@
+
+h1 {
+    font-family: 'Chewy', sans-serif;
+    color: #FFFEF3;
+    font-size: 3em;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+h2 {
+    color: #FFF;
+    font-family: "League Spartan";
+    font-size: 2rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+    align-self: stretch;
+}
+
+h3 {
+    color: #2A3B27;
+    font-family: Chewy;
+    font-size: 4rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+
+}
+body {
+    background-color: #F1F0E1;
+    display: inline-flex;
+    padding-top: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.8125rem;
+    margin: 0;
+    padding: 2%;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    text-align: center;
+    height:fit-content;
+    padding-bottom: 0;
+}
+
+.content {
+    margin: 30px;
+    max-width: 800px;
+
+}
+
+.hero_intro {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.625rem;
+    align-self: stretch;
+    width: 100%;
+
+}
+.intro_card {
+    flex-wrap: wrap;
+    display: flex;
+    padding: 5rem 4.5rem;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1 0 0;
+    align-self: stretch;
+
+    border-radius: 1.875rem;
+    background: #7C8E6A;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    gap: 10px; 
+    
+}
+
+.left_section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.9375rem;
+    flex: 1 0 0;
+    color: #FFFEF3;
+    width: 50%;
+
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+
+}
+
+.button {
+    display: flex;
+    padding: 1.12581rem 1.50106rem;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75056rem;
+    border: 3px solid #F1F0E1;
+    background: #7C8E6A;
+    
+}
+.viewbutton {
+    border-radius: 10px;
+    display: flex;
+    padding: 2% 4%;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75056rem;
+    border: 3px solid #F1F0E1;
+    background-color: transparent;
+
+}
+.viewbutton:hover {
+    background-color: #7C8E6A;
+    color:#F1F0E1
+}
+.left_project h1 {
+    color:#2A3B27
+
+}
+.left_project {
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    flex: 1 0 0;
+    width: 50%;
+
+}
+.projectCard {
+    display: flex;
+    padding: 1.5rem 4%;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    border-radius: 1rem;
+    border: 3px solid #C0CCAC;
+    background: #FFF;
+    max-width: 800px;
+    gap: 0.525rem;
+    width: 100%;
+    flex-wrap: wrap;
+
+}
+
+.projectlanding {
+    display: flex;
+    padding: 1.5rem 4%;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    max-width: 800px;
+    gap: 0.525rem;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.work {
+    margin: 3em;
+}
+
+p {
+    max-width: 800px;
+    color: #000;
+    flex: 1 1 0;
+    font-family: "League Spartan", sans-serif;
+
+}
+
+/*NAV BAR STYLING*/
+
+.navbar {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    position:relative;
+    flex: 1 1 0;
+    border-radius: 2.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    background-color: #FFF;
+    width: 100%;
+    height:fit-content;
+    white-space: nowrap;
+
+}
+
+.nav-logo h3 {
+    font-family: 'Chewy', sans-serif;
+    color: #2E452D;
+    font-size: 4rem;
+
+
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    display: flex;
+    width: auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul li{
+    font-family: "League Spartan";
+    display: flex;
+    height: fit-content;
+    padding: 0 4rem;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1 0 0;
+
+}
+
+nav ul a{
+    color: #2A3B27;
+    text-align: center;
+    font-family: "League Spartan";
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 145%;
+    letter-spacing: -0.0075rem;
+    text-transform: capitalize;
+    text-decoration: none;
+    float: left;
+    display: block;
+    white-space: nowrap; 
+
+} 
+
+
+@media screen and (max-width: 700px) {
+    .mynav {
+        height: fit-content; 
+        flex-direction: column; /* Stack Logo and Links vertically */
+        padding: .01rem;
+        width:100%;
+    }
+
+    .nav-links {
+        flex-direction: column; /* Stack links vertically */
+        gap: 1rem;
+        margin-top: 1rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-logo h3{
+        font-size: 2rem;
+
+    }
+}
+/* Tablet / Laptop screens (approx 1024px and below) */
+@media screen and (max-width: 1024px) {
+    nav ul li {
+        padding: 0 1.5rem;
+    }
+}
+/*footer styling*/
+footer {
+    background-color: #2E452D;
+    display: flex;
+    width: 108rem;
+    padding-top: 3.4375rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.625rem;
+}
+footer p {
+    color:#F1F0E1;
+}
+
+/*images*/
+.image-container {
+  width: 200px;
+  height: 300px;
+
+  background-color: transparent; 
+  border-radius: 10%;
+  overflow: hidden;
+  
+}
+
+.portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 16px;
+
+}
+
+@media screen and (min-width:300px) {
+    .image-container {
+        width: 100%;
+        height: 100%;
+
+    }
+}
+
+/* Styles for tablets (min-width: 768px) */
+@media screen and (min-width: 768px) {
+  .image-container {
+    width: 150px; /* Fixed width for tablets */
+    height: 225px; /* Fixed height for tablets */
+    display: flex;
+
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .image-container {
+    width: 400px; /* Fixed width for desktops */
+    height: 600px; /* Fixed height for desktops */
+  }
+}
